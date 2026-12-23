@@ -13,6 +13,16 @@
 
 ---
 
+### Games
+
+All free, in the browser, no install and no account.
+
+| Game | What you do | Play |
+|---|---|---|
+| [**Ikar**](https://github.com/nikb12e/ikar) | Fly 81 aircraft over the whole Earth on satellite terrain, alone, against bots or online | [ikar.xtrslab.com](https://ikar.xtrslab.com) |
+| **Volan** | Drive 39 cars on the real roads of Slovenia (in Slovenian) | [volan.xtrslab.com](https://volan.xtrslab.com) |
+| **Smuk** | Ski 37 real resorts in Slovenia and Carinthia, built from laser scans, in live weather (in Slovenian) | [smuk.xtrslab.com](https://smuk.xtrslab.com) |
+
 ### Open source
 
 | Repository | What it is | Live |
